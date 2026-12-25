@@ -1,0 +1,9 @@
+tensorflow>=2.16
+tensorflow-datasets
+scikit-learn
+scikeras
+numpy
+pandas
+matplotlib
+seaborn
+jupyter
